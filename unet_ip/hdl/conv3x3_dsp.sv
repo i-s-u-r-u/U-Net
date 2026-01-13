@@ -1,37 +1,3 @@
-// ************************************************************************************************************************
-//
-// Copyright(C) 2025 ACCELR
-// All rights reserved.
-//
-// THIS IS UNPUBLISHED PROPRIETARY SOURCE CODE OF
-// ACCELER LOGIC (PVT) LTD, SRI LANKA.
-//
-// This copy of the Source Code is intended for ACCELR's internal use only and is
-// intended for view by persons duly authorized by the management of ACCELR. No
-// part of this file may be reproduced or distributed in any form or by any
-// means without the written approval of the Management of ACCELR.
-//
-// ACCELR, Sri Lanka            https://accelr.lk
-// No 175/95, John Rodrigo Mw,  info@accelr.net
-// Katubedda, Sri Lanka         +94 77 3166850
-//
-// ************************************************************************************************************************
-//
-// PROJECT      :   ML hardware component library development Project
-// PRODUCT      :   conv3x3
-// FILE         :   conv3x3.sv
-// AUTHOR       :   Upul Ekanayaka
-// DESCRIPTION  :   Convolution(2D) 3x3 operation implementation
-//
-// ************************************************************************************************************************
-//
-// REVISIONS:
-//
-//  Date           Developer               Description
-//  -----------    --------------------    -----------
-//  27-MAR-2025    Upul Ekanayaka          Creation
-//
-//*************************************************************************************************************************
 `timescale 1ns/1ps
 
 module conv3x3_dsp(
